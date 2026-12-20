@@ -1,16 +1,15 @@
-## Hi there 👋
+# Next Consultants
 
-<!--
-**nextconsultants/nextconsultants** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**UK education consultants helping students apply to university.**
 
-Here are some ideas to get you started:
+Website: [nextconsultant.co.uk](https://nextconsultant.co.uk)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Next Consultants is a UK education consultancy that guides students through choosing a course and completing the university admission process, at £0 process cost to students. Our British Council certified team supports school leavers, mature students and people returning to education after a study gap, including those applying to foundation year degrees.
+
+We are consultants, not an education provider. Our head office is in Manchester, and we support students across the UK, with study options in London, Birmingham, Manchester, Leeds, Newcastle, Derby, Nottingham, Luton, Slough and Sunderland.
+
+## Useful links
+
+- Website: https://nextconsultant.co.uk
+- Links: https://linktr.ee/nextconsultants
+- Articles: https://medium.com/@nextconsultants
